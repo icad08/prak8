@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - API Panel</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+  <div class="container" style="margin-top: 100px;">
+    <h1>Admin <span style="color:#e0e0e0;">Login</span></h1>
+    
+    <input id="loginEmail" placeholder="Admin Email" type="email">
+    <input id="loginPass" placeholder="Admin Password" type="password">
+    
+    <button onclick="login()">Login to Dashboard</button>
+
+    <hr style="border-color: rgba(255,255,255,0.1); margin: 20px 0;">
+
+    <div style="text-align: center;">
+        <p style="color: #aaa; font-size: 0.9rem;">Belum punya akun?</p>
+        <button onclick="window.location.href='index.html'" 
+                style="background-color: transparent; border: 1px solid #76e1ff; color: #76e1ff;">
+            Register Admin Baru
+        </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
