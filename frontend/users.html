@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="users.html" class="active">Users</a>
+    <a href="apikey.html">API Key</a>
+    <a href="login.html" style="color: #ff6b6b;">Logout</a>
+  </nav>
+
+  <div class="container">
+    <h1>User <span style="color:#e0e0e0;">Manager</span></h1>
+
+    <h2>Create New User</h2>
+    <input id="first" placeholder="First Name">
+    <input id="last" placeholder="Last Name">
+    <input id="email" placeholder="Email Address" type="email">
+    <button onclick="createUser()">Create New User</button>
+
+    <hr style="border-color: rgba(255,255,255,0.1); margin: 30px 0;">
+
+    <h2>Registered Users</h2>
+    <button onclick="loadUsers()">Load Users List</button>
+    <ul id="userList"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
