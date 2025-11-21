@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" style="margin-top: 50px;">
+    <h1>Register <span style="color:#e0e0e0;">Admin</span></h1>
+    
+    <p style="text-align: center; color: #aaa; margin-bottom: 20px;">
+      Selamat datang! Silakan buat akun admin untuk memulai.
+    </p>
+
+    <input id="regEmail" placeholder="New Admin Email" type="email">
+    <input id="regPass" placeholder="New Admin Password" type="password">
+    
+    <button onclick="registerAdmin()">Create Account</button>
+    
+    <hr style="border-color: rgba(255,255,255,0.1); margin: 20px 0;">
+
+    <div style="text-align: center;">
+        <p style="color: #aaa; font-size: 0.9rem;">Sudah punya akun?</p>
+        <button onclick="window.location.href='login.html'" 
+                style="background-color: transparent; border: 1px solid #00bcd4; color: #00bcd4;">
+            Login Disini
+        </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
