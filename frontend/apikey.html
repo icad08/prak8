@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Key Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="users.html">Users</a>
+    <a href="apikey.html" class="active">API Key</a>
+    <a href="login.html" style="color: #ff6b6b;">Logout</a>
+  </nav>
+
+  <div class="container">
+    <h1>API Key <span style="color:#e0e0e0;">Gen</span></h1>
+
+    <h2>Generate Key</h2>
+    <input id="apiUserId" placeholder="Target User ID">
+    <label for="apiDate">Key Expiration Date:</label>
+    <input id="apiDate" type="date">
+    <button onclick="generateKey()">Generate API Key</button>
+
+    <h3 style="margin-top:30px;">Generated Key</h3>
+    <pre id="keyResult">Your API key will appear here...</pre>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
